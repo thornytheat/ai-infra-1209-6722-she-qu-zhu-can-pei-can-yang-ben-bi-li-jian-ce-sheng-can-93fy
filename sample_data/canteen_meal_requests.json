@@ -1,0 +1,69 @@
+{
+  "normal_requests": [
+    {
+      "request_id": "req_meal_1001",
+      "diner_id": "elder_hz_88201",
+      "canteen_id": "canteen_changshou_01",
+      "meal_slot": "lunch",
+      "requested_at": "2026-12-06T11:30:00Z",
+      "dietary_tag": "soft_low_sodium",
+      "sodium_mg": 410.0,
+      "glycemic_load": 18.5,
+      "texture_grade": "soft",
+      "dish_candidates": [
+        {"dish_id": "dish_steamed_fish_tofu", "raw_logit": 2.4, "propensity": 0.45, "expected_waste": 0.08},
+        {"dish_id": "dish_braised_pork_soft", "raw_logit": 1.6, "raw_score_note": "moderate", "propensity": 0.35, "expected_waste": 0.14},
+        {"dish_id": "dish_pumpkin_millet", "raw_logit": 0.9, "propensity": 0.20, "expected_waste": 0.06}
+      ]
+    },
+    {
+      "request_id": "req_meal_1002",
+      "diner_id": "elder_hz_88202",
+      "canteen_id": "canteen_changshou_01",
+      "meal_slot": "lunch",
+      "requested_at": "2026-12-06T12:15:00Z",
+      "dietary_tag": "diabetic_low_gi",
+      "sodium_mg": 520.0,
+      "glycemic_load": 11.2,
+      "texture_grade": "regular",
+      "dish_candidates": [
+        {"dish_id": "dish_bitter_gourd_egg", "raw_logit": 2.1, "propensity": 0.50, "expected_waste": 0.09},
+        {"dish_id": "dish_buckwheat_chicken", "raw_logit": 1.8, "propensity": 0.30, "expected_waste": 0.10},
+        {"dish_id": "dish_bok_choy_mushroom", "raw_logit": 0.7, "propensity": 0.20, "expected_waste": 0.07}
+      ]
+    }
+  ],
+  "degraded_requests": [
+    {
+      "request_id": "req_meal_deg_extreme_logits",
+      "diner_id": "elder_hz_99001",
+      "canteen_id": "canteen_changshou_01",
+      "meal_slot": "lunch",
+      "requested_at": "2026-12-06T11:45:00Z",
+      "dietary_tag": "standard_balanced",
+      "sodium_mg": 620.0,
+      "glycemic_load": 22.0,
+      "texture_grade": "regular",
+      "dish_candidates": [
+        {"dish_id": "dish_extreme_a", "raw_logit": 500.0, "propensity": 0.60, "expected_waste": 0.11},
+        {"dish_id": "dish_extreme_b", "raw_logit": -500.0, "propensity": 0.25, "expected_waste": 0.35},
+        {"dish_id": "dish_extreme_c", "raw_logit": 498.5, "propensity": 0.15, "expected_waste": 0.12}
+      ]
+    },
+    {
+      "request_id": "req_meal_deg_ood_dietary",
+      "diner_id": "elder_hz_99002",
+      "canteen_id": "canteen_jingan_02",
+      "meal_slot": "dinner",
+      "requested_at": "2026-12-06T17:30:00Z",
+      "dietary_tag": "dysphagia_puree",
+      "sodium_mg": 1480.0,
+      "glycemic_load": 49.0,
+      "texture_grade": "regular",
+      "dish_candidates": [
+        {"dish_id": "dish_ood_spicy_fried", "raw_logit": -3.2, "propensity": 0.01, "expected_waste": 0.48},
+        {"dish_id": "dish_ood_hard_ribs", "raw_logit": -3.5, "propensity": 0.02, "expected_waste": 0.52}
+      ]
+    }
+  ]
+}

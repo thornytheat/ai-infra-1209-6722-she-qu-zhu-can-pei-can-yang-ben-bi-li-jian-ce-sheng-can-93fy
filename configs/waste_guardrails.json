@@ -1,0 +1,14 @@
+{
+  "guardrail_version": "2026.12.01",
+  "max_plate_waste_rate": 0.22,
+  "max_waste_delta_over_control": 0.05,
+  "max_dish_return_rate": 0.10,
+  "min_srm_p_value": 0.005,
+  "min_sample_size_per_variant": 20,
+  "variance_eps": 1e-9,
+  "temperature_calibration": 1.45,
+  "helmholtz_energy_ood_threshold": -1.25,
+  "min_propensity_clip": 0.05,
+  "baseline_fallback_variant": "control_baseline",
+  "code_version": "0.1.0"
+}

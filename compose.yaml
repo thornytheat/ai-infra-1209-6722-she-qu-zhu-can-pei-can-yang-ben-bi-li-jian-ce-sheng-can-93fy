@@ -1,0 +1,18 @@
+services:
+  elder-meal-ab:
+    build: .
+    container_name: elder-meal-ab
+    ports:
+      - "${EMA2_HOST_PORT:-19222}:8000"
+    environment:
+      EMA2_HOST: "0.0.0.0"
+      EMA2_PORT: "8000"
+      EMA2_DB_PATH: "/app/data/elder_meal_ab.sqlite3"
+      EMA2_CONFIG_DIR: "/app/configs"
+      EMA2_EXPORT_DIR: "/app/data/exports"
+    volumes:
+      - elder_meal_ab_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  elder_meal_ab_data:

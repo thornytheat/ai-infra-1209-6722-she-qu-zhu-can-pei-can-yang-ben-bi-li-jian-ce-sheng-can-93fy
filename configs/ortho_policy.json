@@ -1,0 +1,47 @@
+{
+  "policy_version": "2026.12.01",
+  "bucket_total": 1000,
+  "priority_ranks": {
+    "clinical_diet_hold": 400,
+    "exclusive_canteen": 300,
+    "orthogonal_layer": 200,
+    "baseline": 100
+  },
+  "layers": [
+    {
+      "layer_id": "texture_adaptation",
+      "salt": "elder_texture_salt_v3",
+      "domain_type": "orthogonal_layer",
+      "default_variant": "control_baseline",
+      "depends_on": []
+    },
+    {
+      "layer_id": "portion_nutrition_rank",
+      "salt": "elder_portion_salt_v2",
+      "domain_type": "orthogonal_layer",
+      "default_variant": "control_baseline",
+      "depends_on": ["texture_adaptation"]
+    },
+    {
+      "layer_id": "low_sodium_clinical_hold",
+      "salt": "elder_clinical_salt_v1",
+      "domain_type": "clinical_diet_hold",
+      "default_variant": "clinical_safe_menu",
+      "depends_on": []
+    },
+    {
+      "layer_id": "canteen_exclusive_pilot",
+      "salt": "elder_canteen_excl_v1",
+      "domain_type": "exclusive_canteen",
+      "default_variant": "control_baseline",
+      "depends_on": []
+    }
+  ],
+  "dietary_profiles": {
+    "standard_balanced": {"max_sodium_mg": 780, "max_glycemic_load": 28, "texture_grades": ["regular", "soft"]},
+    "soft_low_sodium": {"max_sodium_mg": 450, "max_glycemic_load": 24, "texture_grades": ["soft", "minced"]},
+    "diabetic_low_gi": {"max_sodium_mg": 600, "max_glycemic_load": 14, "texture_grades": ["regular", "soft"]},
+    "purine_controlled": {"max_sodium_mg": 650, "max_glycemic_load": 24, "texture_grades": ["regular", "soft"]},
+    "dysphagia_puree": {"max_sodium_mg": 500, "max_glycemic_load": 20, "texture_grades": ["puree"]}
+  }
+}

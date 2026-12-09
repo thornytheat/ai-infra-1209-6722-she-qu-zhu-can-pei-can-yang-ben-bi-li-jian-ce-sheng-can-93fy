@@ -1,0 +1,56 @@
+{
+  "healthy_batch": {
+    "exp_id": "exp_soft_texture_v2",
+    "expected_ratios": {"control_baseline": 0.5, "texture_boost_v2": 0.5},
+    "variants": [
+      {
+        "variant_id": "control_baseline",
+        "served_count": 200,
+        "returned_count": 6,
+        "waste_observations": [0.09, 0.11, 0.08, 0.10, 0.12, 0.09, 0.10, 0.11, 0.08, 0.10, 0.09, 0.11, 0.10, 0.08, 0.09, 0.12, 0.10, 0.09, 0.11, 0.10]
+      },
+      {
+        "variant_id": "texture_boost_v2",
+        "served_count": 196,
+        "returned_count": 4,
+        "waste_observations": [0.07, 0.08, 0.06, 0.07, 0.09, 0.07, 0.08, 0.06, 0.07, 0.08, 0.07, 0.09, 0.06, 0.08, 0.07, 0.08, 0.06, 0.07, 0.08, 0.07]
+      }
+    ]
+  },
+  "degraded_breach_batch": {
+    "exp_id": "exp_soft_texture_v2",
+    "expected_ratios": {"control_baseline": 0.5, "texture_boost_v2": 0.5},
+    "variants": [
+      {
+        "variant_id": "control_baseline",
+        "served_count": 120,
+        "returned_count": 3,
+        "waste_observations": [0.10, 0.11, 0.09, 0.10, 0.12, 0.10, 0.09, 0.11, 0.10, 0.10, 0.09, 0.11, 0.10, 0.12, 0.09, 0.10, 0.11, 0.10, 0.09, 0.11]
+      },
+      {
+        "variant_id": "texture_boost_v2",
+        "served_count": 280,
+        "returned_count": 42,
+        "waste_observations": [0.31, 0.34, 0.29, 0.35, 0.33, 0.30, 0.32, 0.36, 0.28, 0.34, 0.31, 0.33, 0.35, 0.30, 0.32, 0.34, 0.29, 0.31, 0.33, 0.35]
+      }
+    ]
+  },
+  "degraded_numerical_edge_batch": {
+    "exp_id": "exp_edge_offset_zero",
+    "expected_ratios": {"control_baseline": 0.5, "zero_waste_arm": 0.5},
+    "variants": [
+      {
+        "variant_id": "control_baseline",
+        "served_count": 25,
+        "returned_count": 0,
+        "waste_observations": [100000.0001, 100000.0003, 100000.0002, 100000.0004, 100000.0001, 100000.0003]
+      },
+      {
+        "variant_id": "zero_waste_arm",
+        "served_count": 0,
+        "returned_count": 0,
+        "waste_observations": [0.0, 0.0, 0.0, 0.0]
+      }
+    ]
+  }
+}

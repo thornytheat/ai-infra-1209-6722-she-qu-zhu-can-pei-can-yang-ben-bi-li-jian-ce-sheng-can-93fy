@@ -1,0 +1,65 @@
+{
+  "flight_windows": [
+    {
+      "flight_id": "flight_breakfast",
+      "meal_slot": "breakfast",
+      "window_start": "2026-12-06T06:00:00Z",
+      "window_end": "2026-12-06T11:00:00Z"
+    },
+    {
+      "flight_id": "flight_lunch",
+      "meal_slot": "lunch",
+      "window_start": "2026-12-06T11:00:00Z",
+      "window_end": "2026-12-06T14:00:00Z"
+    },
+    {
+      "flight_id": "flight_dinner",
+      "meal_slot": "dinner",
+      "window_start": "2026-12-06T16:30:00Z",
+      "window_end": "2026-12-06T20:00:00Z"
+    }
+  ],
+  "overlapping_flight_probe": [
+    {
+      "flight_id": "flight_lunch_v1",
+      "meal_slot": "lunch",
+      "window_start": "2026-12-06T11:00:00Z",
+      "window_end": "2026-12-06T14:00:00Z"
+    },
+    {
+      "flight_id": "flight_lunch_v2_overlap",
+      "meal_slot": "lunch",
+      "window_start": "2026-12-06T13:00:00Z",
+      "window_end": "2026-12-06T15:00:00Z"
+    }
+  ],
+  "experiments": [
+    {
+      "exp_id": "exp_soft_texture_v2",
+      "layer_id": "texture_adaptation",
+      "domain_type": "orthogonal_layer",
+      "canteen_id": "canteen_changshou_01",
+      "window_start": "2026-12-06T06:00:00Z",
+      "window_end": "2026-12-06T22:00:00Z",
+      "traffic_pct": 1.0,
+      "variants": [
+        {"variant_id": "control_baseline", "weight": 0.5},
+        {"variant_id": "texture_boost_v2", "weight": 0.5}
+      ],
+      "expected_version": 0
+    },
+    {
+      "exp_id": "exp_clinical_sodium_guard",
+      "layer_id": "low_sodium_clinical_hold",
+      "domain_type": "clinical_diet_hold",
+      "canteen_id": "canteen_changshou_01",
+      "window_start": "2026-12-06T06:00:00Z",
+      "window_end": "2026-12-06T22:00:00Z",
+      "traffic_pct": 1.0,
+      "variants": [
+        {"variant_id": "clinical_safe_menu", "weight": 1.0}
+      ],
+      "expected_version": 0
+    }
+  ]
+}
